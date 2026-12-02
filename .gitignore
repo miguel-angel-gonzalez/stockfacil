@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+# Cliente web compilado desde client/
+public/js/
+# Datos de ejecución
+data/
+*.log
+.DS_Store
